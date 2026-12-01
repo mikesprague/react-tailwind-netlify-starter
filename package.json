@@ -64,7 +64,7 @@
     "@vitejs/plugin-react": "6.3.0",
     "concurrently": "10.0.7",
     "cssnano": "9.9.0",
-    "cz-git": "1.14.0",
+    "cz-git": "1.14.1",
     "globals": "17.14.0",
     "netlify-cli": "27.20.1",
     "oxfmt": "0.80.0",
