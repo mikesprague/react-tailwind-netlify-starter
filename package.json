@@ -63,7 +63,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "concurrently": "10.0.7",
-    "cssnano": "9.9.0",
+    "cssnano": "10.0.0",
     "cz-git": "1.14.1",
     "globals": "17.14.0",
     "netlify-cli": "27.21.0",
