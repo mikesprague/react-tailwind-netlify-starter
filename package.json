@@ -89,7 +89,7 @@
     "glob": "^14.0.7",
     "h3": "^2.0.8",
     "micromatch": "^4.0.8",
-    "minimatch": "^11.0.10",
+    "minimatch": "^11.0.31",
     "postcss-selector-parser": "^7.2.1",
     "qs": "^6.17.0",
     "rollup": "^4.65.1",
